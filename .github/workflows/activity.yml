@@ -16,6 +16,10 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: activity
+          path: chart
       - name: Draw the chart
         run: node scripts/activity.mjs
         env:
@@ -23,8 +27,10 @@ jobs:
           LOGIN: ${{ github.repository_owner }}
       - name: Commit if it changed
         run: |
-          git diff --quiet -- assets && exit 0
+          cd chart
+          git add activity-light.svg activity-dark.svg
+          git diff --cached --quiet && exit 0
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git commit -m "chore: update activity chart" -- assets
-          git push
+          git commit -m "chore: update activity chart"
+          git push origin HEAD:activity

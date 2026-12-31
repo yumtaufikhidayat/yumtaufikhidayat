@@ -1,4 +1,4 @@
-// Draws assets/activity-{light,dark}.svg from the public contribution calendar.
+// Draws activity-{light,dark}.svg into OUT (default: chart/) from the public contribution calendar.
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const login = process.env.LOGIN || "yumtaufikhidayat";
@@ -68,7 +68,8 @@ ${months.join("")}
 `;
 }
 
-mkdirSync("assets", { recursive: true });
-writeFileSync("assets/activity-light.svg", svg({ bg: "#ffffff", line: "#d0d7de", text: "#1f2328", muted: "#59636e", bar: "#1a7f37" }));
-writeFileSync("assets/activity-dark.svg", svg({ bg: "#0d1117", line: "#30363d", text: "#e6edf3", muted: "#9198a1", bar: "#3fb950" }));
+const out = process.env.OUT || "chart";
+mkdirSync(out, { recursive: true });
+writeFileSync(`${out}/activity-light.svg`, svg({ bg: "#ffffff", line: "#d0d7de", text: "#1f2328", muted: "#59636e", bar: "#1a7f37" }));
+writeFileSync(`${out}/activity-dark.svg`, svg({ bg: "#0d1117", line: "#30363d", text: "#e6edf3", muted: "#9198a1", bar: "#3fb950" }));
 console.log(stats.map((s) => s.join(" ")).join(" | "));
