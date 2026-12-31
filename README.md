@@ -22,7 +22,7 @@ External code reviewer at [Dicoding](https://www.dicoding.com/users/yumtaufikhid
 
 <table width="100%">
 <tr>
-<td width="80" valign="top" align="center"><img src="assets/monegers-icon.webp" width="48" height="48" alt=""></td>
+<td width="80" valign="middle" align="center"><img src="assets/monegers-icon.webp" width="48" height="48" align="top" alt=""></td>
 <td valign="top">
 <b>Monegers</b><br>
 A daily allowance app that shows what is safe to spend today. Works offline, no account.<br>
@@ -31,7 +31,7 @@ A daily allowance app that shows what is safe to spend today. Works offline, no 
 </td>
 </tr>
 <tr>
-<td width="80" valign="top" align="center"><img src="assets/applymate-icon.webp" width="48" height="48" alt=""></td>
+<td width="80" valign="middle" align="center"><img src="assets/applymate-icon.webp" width="48" height="48" align="top" alt=""></td>
 <td valign="top">
 <b>ApplyMate</b><br>
 A notebook for the job hunt: follow each application and get reminders. Encrypted, on your phone.<br>
@@ -40,7 +40,7 @@ A notebook for the job hunt: follow each application and get reminders. Encrypte
 </td>
 </tr>
 <tr>
-<td width="80" valign="top" align="center"><img src="assets/movieshow-icon.webp" width="48" height="48" alt=""></td>
+<td width="80" valign="middle" align="center"><img src="assets/movieshow-icon.webp" width="48" height="48" align="top" alt=""></td>
 <td valign="top">
 <b>The Movie Show</b><br>
 Movie and TV show discovery with data from TMDB, maintained since 2021.<br>
@@ -54,7 +54,7 @@ Movie and TV show discovery with data from TMDB, maintained since 2021.<br>
 
 <table width="100%">
 <tr>
-<td width="80" valign="top" align="center"><img src="assets/rio-icon.svg" width="48" height="48" alt=""></td>
+<td width="80" valign="middle" align="center"><img src="assets/rio-icon.svg" width="48" height="48" align="top" alt=""></td>
 <td valign="top">
 <b>rio</b><br>
 You talk to one Claude Code agent, and it runs a worker agent in each of your projects.<br>
@@ -63,7 +63,7 @@ You talk to one Claude Code agent, and it runs a worker agent in each of your pr
 </td>
 </tr>
 <tr>
-<td width="80" valign="top" align="center"><img src="assets/sapujagat-192.png" width="48" height="48" alt=""></td>
+<td width="80" valign="middle" align="center"><img src="assets/sapujagat-192.png" width="48" height="48" align="top" alt=""></td>
 <td valign="top">
 <b>Sapu Jagat</b><br>
 A disk cleaner for developers on Apple Silicon Macs and Linux. It explains what is safe before moving anything to Trash.<br>
@@ -72,7 +72,7 @@ A disk cleaner for developers on Apple Silicon Macs and Linux. It explains what 
 </td>
 </tr>
 <tr>
-<td width="80" valign="top" align="center"><img src="assets/composer-icon.svg" width="48" height="48" alt=""></td>
+<td width="80" valign="middle" align="center"><img src="assets/composer-icon.svg" width="48" height="48" align="top" alt=""></td>
 <td valign="top">
 <b>Screenshot Composer</b><br>
 Compose Play Store screenshots in the browser and export them in one ZIP.<br>
