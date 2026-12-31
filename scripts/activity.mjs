@@ -5,15 +5,45 @@ const login = process.env.LOGIN || "yumtaufikhidayat";
 // Everything here is limited to public data, so a personal token and the
 // Actions token give the same numbers (private contributions are only counted
 // in the calendar, as the public profile does).
+// Retries what can pass on a later try: network errors, 5xx, rate limits,
+// GraphQL errors and incomplete search results. Giving up throws before any
+// file is written, so the previous chart stays.
 async function api(path, payload) {
-  const res = await fetch(`https://api.github.com/${path}`, {
-    method: payload ? "POST" : "GET",
-    headers: { Authorization: `bearer ${process.env.GITHUB_TOKEN}` },
-    body: payload && JSON.stringify(payload),
-  });
-  const body = await res.json();
-  if (!res.ok || body.errors || body.incomplete_results) throw new Error(`${path}: ${JSON.stringify(body)}`);
-  return body;
+  for (let attempt = 1; ; attempt++) {
+    let res, body, error;
+    try {
+      res = await fetch(`https://api.github.com/${path}`, {
+        method: payload ? "POST" : "GET",
+        headers: { Authorization: `bearer ${process.env.GITHUB_TOKEN}` },
+        body: payload && JSON.stringify(payload),
+      });
+      body = await res.json();
+      if (res.ok && !body.errors && !body.incomplete_results) return body;
+      error = `${res.status} ${JSON.stringify(body)}`;
+    } catch (e) {
+      error = `${res?.status ?? "no response"} ${e.message}`;
+    }
+    const wait = retryWait(res, body, attempt);
+    if (attempt === 3 || wait === null) throw new Error(`${path}: ${error}`);
+    console.warn(`${path}: ${error}; retrying in ${wait}s`);
+    await new Promise((ok) => setTimeout(ok, wait * 1000));
+  }
+}
+
+// Seconds to wait before the next try, or null when another try will not help
+// or the limit resets too far ahead.
+function retryWait(res, body, attempt) {
+  if (!res) return 10 * attempt;
+  const after = Number(res.headers.get("retry-after"));
+  const reset = res.headers.get("x-ratelimit-remaining") === "0"
+    ? Math.ceil(Number(res.headers.get("x-ratelimit-reset")) - Date.now() / 1000) + 1
+    : 0;
+  const limited = res.status === 429 || after > 0 || reset > 0 || /rate limit/i.test(body?.message) ||
+    body?.errors?.some((e) => /^RATE_LIMIT/.test(e.type));
+  if (!limited && res.status >= 400 && res.status < 500) return null;
+  // Without a header, GitHub asks for at least a minute after a rate limit.
+  const wait = after || (reset > 0 ? reset : (limited ? 60 : 10) * attempt);
+  return wait > 300 ? null : wait;
 }
 const graphql = async (query, variables) => (await api("graphql", { query, variables })).data;
 
