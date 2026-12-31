@@ -8,7 +8,7 @@ I build banking apps at work and ship my own products after hours.
 
 [![taufikhidayat.cv](https://img.shields.io/badge/taufikhidayat.cv-1b1c17?style=flat-square)](https://taufikhidayat.cv/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square)](https://linkedin.com/in/taufik-hidayat)
-[![Medium](https://img.shields.io/badge/Medium-000000?style=flat-square&logo=medium&logoColor=white)](https://yumtaufikhidayat.medium.com/)
+[![Medium](https://img.shields.io/badge/Medium-000000?style=flat-square&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjQuNCA0LjQgMTUuMiAxNS4yIiBmaWxsPSJ3aGl0ZSI%2BPHBhdGggZD0iTTQuNDA4IDUuNTgzaDQuMTY1bDMuNTg4IDguNDM1IDMuNTktOC40MzVoMy44NjR2LjE0NmwtLjAxOS4wMDRjLS43MDUuMTYtMS4wNjMuMzk3LTEuMDYzIDEuMjU0aC0uMDAzbC4wMDMgMTAuMjc0Yy4wNi42NzYuNDI0Ljg4NSAxLjA2MyAxLjAzbC4wMi4wMDR2LjE0NWgtNC45MjN2LS4xNDVsLjAxOS0uMDA1Yy42MzktLjE0NC45OTQtLjM1MyAxLjA1NC0xLjAzVjcuMjY3bC00Ljc0NSAxMS4xNWgtLjI2MUw2LjE1IDcuNTY5djkuNDQ1YzAgLjg1Ny4zNTggMS4wOTQgMS4wNjMgMS4yNTNsLjAyLjAwNHYuMTQ3SDQuNDA1di0uMTQ3bC4wMTktLjAwNGMuNzA1LS4xNiAxLjA2NS0uMzk3IDEuMDY1LTEuMjUzVjYuOTg3YzAtLjg1Ny0uMzU4LTEuMDk0LTEuMDY0LTEuMjU0bC0uMDE4LS4wMDR6Ii8%2BPC9zdmc%2B)](https://yumtaufikhidayat.medium.com/)
 [![Play Store](https://img.shields.io/badge/Play_Store-414141?style=flat-square&logo=googleplay&logoColor=white)](https://play.google.com/store/apps/dev?id=5667961808037787969)
 [![Book a call](https://img.shields.io/badge/Book_a_call-292929?style=flat-square)](https://cal.com/yumtaufikhidayat)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square)](mailto:hello@taufikhidayat.cv)
@@ -27,7 +27,7 @@ External code reviewer at [Dicoding](https://www.dicoding.com/users/yumtaufikhid
 <b>Monegers</b><br>
 A daily allowance app that shows what is safe to spend today. Works offline, no account.<br>
 <img src="https://img.shields.io/badge/Kotlin_Multiplatform-57606a?style=flat-square" alt="Kotlin Multiplatform"> <img src="https://img.shields.io/badge/Compose_Multiplatform-57606a?style=flat-square" alt="Compose Multiplatform"> <img src="https://img.shields.io/badge/MVI-57606a?style=flat-square" alt="MVI"> <img src="https://img.shields.io/badge/Koin-57606a?style=flat-square" alt="Koin"> <img src="https://img.shields.io/badge/Room-57606a?style=flat-square" alt="Room"><br>
-<a href="https://taufikhidayat.cv/monegers/">Case study</a> · <a href="https://play.google.com/store/apps/details?id=id.yumtaufikhidayat.monegers">Google Play</a> · <a href="https://taufikhidayat.cv/monegers/android/en/">Website</a>
+<a href="https://taufikhidayat.cv/monegers/">Case study</a> · <a href="https://play.google.com/store/apps/details?id=id.yumtaufikhidayat.monegers">Google Play</a> · <a href="https://taufikhidayat.cv/monegers/android/en/">Website</a><picture><source media="(min-width: 1180px)" srcset="assets/spacer-wide.svg"><img src="assets/spacer.svg" align="right" alt=""></picture>
 </td>
 </tr>
 <tr>
