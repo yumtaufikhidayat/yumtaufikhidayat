@@ -99,6 +99,7 @@ Compose Play Store screenshots in the browser and export them in one ZIP.<br>
 ## Activity
 
 <picture>
+  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/yumtaufikhidayat/yumtaufikhidayat/activity/activity-narrow.svg">
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/yumtaufikhidayat/yumtaufikhidayat/activity/activity-dark.svg">
   <img src="https://raw.githubusercontent.com/yumtaufikhidayat/yumtaufikhidayat/activity/activity-light.svg" width="100%" alt="GitHub contributions in the last year, by week">
 </picture>
